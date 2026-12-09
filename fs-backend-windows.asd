@@ -1,7 +1,7 @@
 (defsystem "fs-backend-windows"
   :version "0.2.0"
   :description "Windows ReadDirectoryChangesW change journals (:rdcw) and ReFS / Dev Drive block cloning (:block-clone) for cl-stack-pathlib"
-  :author "egao1980"
+  :author "Nikolai Matiushev"
   :license "MIT"
   ;; kernel32 only (CreateFileW, ReadDirectoryChangesW, DeviceIoControl, ...):
   ;; a system DLL, opened in src/ffi.lisp at load time on Windows. No overlay.
