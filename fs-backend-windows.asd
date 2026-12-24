@@ -19,7 +19,7 @@
 
 (defsystem "fs-backend-windows/tests"
   :depends-on ("fs-backend-windows" "cl-stack-pathlib/journal-suite"
-               "cl-stack-pathlib/clone-suite" "bordeaux-threads" "cffi" "rove" "uiop")
+               "cl-stack-pathlib/clone-suite" "bordeaux-threads" "cffi" (:version "rove" "0.15.1") (:version "rove-fixtures" "0.1.2") "uiop")
   :pathname "tests"
   :serial t
   :components ((:file "package")
